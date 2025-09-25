@@ -3,6 +3,7 @@
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
     <!--<Table id="idProducts" inset="false" items="{/results}"> -->
+    
     <Table id="idProducts" inset="false" items="{/Products}"> <!--by using Entity Set Auto Binded-->
         <columns>
             <Column>
